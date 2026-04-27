@@ -15,7 +15,7 @@ public class Programa {
         double totalCompra = calcularTotal(precioProducto1, precioProducto2, precioProducto3);
 
         mostrarCliente(nombreCliente);
-        mostrarTotal(totalCompra);
+        mostrarTotalCompra(totalCompra);
 
         aplicarDescuento(totalCompra);
         mostrarEnvio(totalCompra);
@@ -30,7 +30,7 @@ public class Programa {
         System.out.println("Cliente: " + nombre);
     }
 
-    public static void mostrarTotal(double total) {
+    public static void mostrarTotalCompra(double total) {
         System.out.println("Total: " + total);
     }
 
